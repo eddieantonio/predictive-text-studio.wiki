@@ -1,12 +1,12 @@
 Official Keyman API doc: [click me!!!](https://help.keyman.com/developer/cloud/search/1.0/)
 ## Get Keyboard info
 - Background: Display the matched keyboard from Keyman for the currently selected BCP-47 tag [#153](https://github.com/eddieantonio/predictive-text-studio/issues/153) 
-- 3 different ways to retrieve keyboard information. 
+- _**3** different ways_ to retrieve keyboard information. 
 
 ### 1. Retrieve all information at once with **language name**
-- Endpoint:`https://api.keyman.com/search/?q=[Language Name]`
-- Query with: Language Name
-- Result: Keyboard list & all keyboard detail of all keyboard in the list
+- **Endpoint**:`https://api.keyman.com/search/?q=[Language Name]`
+- **Query With**: Language Name
+- **Result**: Keyboard list & all keyboard detail of all keyboard in the list
 
 **Example:**
 
@@ -73,9 +73,9 @@ The API returns a list of scripture that is associated with **Plains Cree**
 
 ### 2. Retrieve keyboard(s) associated with a BCP-47 tag
 
-- Endpoint:`https://api.keyman.com/search/?q=[BCP-47 tag]`
-- Query with: BCP-47 tag
-- Result: Keyboard list
+- **Endpoint**:`https://api.keyman.com/search/?q=[BCP-47 tag]`
+- **Query With**: BCP-47 tag
+- **Result**: Keyboard list
 
 **Example:**
 The API returns a list of scripture that is associated with **Plains Cree** 
@@ -97,8 +97,8 @@ The API returns a list of scripture that is associated with **Plains Cree**
 }
 ```
 ### 3. Retrieve detailed information of a keyboard 
-- Endpoint:`https://api.keyman.com/search/?q=[keyboard]`
-- Query with: keyboard
+- **Endpoint**:`https://api.keyman.com/search/?q=[keyboard]`
+- **Query With**: keyboard
 - Result: Keyboard detail
 
 **Example:**
