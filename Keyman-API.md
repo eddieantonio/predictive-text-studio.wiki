@@ -97,7 +97,7 @@ The API returns a list of scripture that is associated with **Plains Cree**
 }
 ```
 ### 3. Retrieve detailed information of a keyboard 
-- **Endpoint**:`https://api.keyman.com/search/?q=[keyboard]`
+- **Endpoint**:`https://api.keyman.com/search/?q=k:[keyboard]`
 - **Query With**: keyboard
 - **Result**: Keyboard detail
 
