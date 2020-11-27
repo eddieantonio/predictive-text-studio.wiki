@@ -1,6 +1,7 @@
 Official Keyman API doc: [click me!!!](https://help.keyman.com/developer/cloud/search/1.0/)
-## Display the matched keyboard from Keyman for the currently selected BCP-47 tag [#153](https://github.com/eddieantonio/predictive-text-studio/issues/153)
-- Background: [click me!!!](https://github.com/eddieantonio/predictive-text-studio/issues/153)
+## Get Keyboard info
+- Background: Display the matched keyboard from Keyman for the currently selected BCP-47 tag [#153](https://github.com/eddieantonio/predictive-text-studio/issues/153) 
+- 3 different ways to retrieve keyboard information. 
 
 ### 1. Retrieve all information at once with **language name**
 - Endpoint:`https://api.keyman.com/search/?q=[Language Name]`
