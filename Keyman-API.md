@@ -1,11 +1,12 @@
-Official Keyman API doc: [click me](https://help.keyman.com/developer/cloud/search/1.0/)
+Official Keyman API doc: [click me!!!](https://help.keyman.com/developer/cloud/search/1.0/)
 ## Display the matched keyboard from Keyman for the currently selected BCP-47 tag [#153](https://github.com/eddieantonio/predictive-text-studio/issues/153)
-- To retrieve associated scripts of a language can be query by 
-`https://api.keyman.com/search/?q=[Language Name]`
+- Background: [click me!!!](https://github.com/eddieantonio/predictive-text-studio/issues/153)
+- To retrieve associated script(s) for a language the following endpoint`https://api.keyman.com/search/?q=[Language Name]`
+- The endpoint return a list of keyboard(s) that is associated with the language as well as a **detailed information** on each keyboard. 
 #### Example: 
-The API returns a list of scripture that is associated with **Plains Cree** and 
-**GET**: `https://api.keyman.com/search/?q=Plains Cree`
-**Returning object** 
+The API returns a list of scripture that is associated with **Plains Cree** 
+- **GET**: `https://api.keyman.com/search/?q=Plains Cree`
+- **Returning object** 
 ```
 {
     "languages": [
