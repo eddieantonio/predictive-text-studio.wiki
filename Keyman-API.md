@@ -6,7 +6,9 @@ Official Keyman API doc: [click me!!!](https://help.keyman.com/developer/cloud/s
 #### Example: 
 The API returns a list of scripture that is associated with **Plains Cree** 
 - **GET**: `https://api.keyman.com/search/?q=Plains Cree`
+- In the **keyboards** object we can get the full name a keyboard. Example: `ᓀᐦᐃᔭᐍᐏᐣ (Cree Syllabics)` can be found in the returning object. 
 - **Returning object** 
+- Note: Omitted the full **keyboards** detailed list for the purpose of cleaner view 
 ```
 {
     "languages": [
