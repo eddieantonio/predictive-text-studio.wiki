@@ -87,7 +87,7 @@ The API returns a list of scripture that is associated with **Plains Cree**
     ]
 }
 ```
-### 2. Retrieve detailed information of a keyboard 
+### 3. Retrieve detailed information of a keyboard 
 - **GET**: `https://api.keyman.com/search/?q=k:fv_plains_cree`
 - **Returning object** 
 ```
