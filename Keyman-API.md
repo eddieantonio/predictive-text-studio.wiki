@@ -3,9 +3,12 @@ Official Keyman API doc: [click me!!!](https://help.keyman.com/developer/cloud/s
 - Background: [click me!!!](https://github.com/eddieantonio/predictive-text-studio/issues/153)
 
 ### 1. Retrieve all information at once with **language name**
-- To retrieve associated script(s) for a language the following endpoint`https://api.keyman.com/search/?q=[Language Name]`
-- The endpoint return a list of keyboard(s) that is associated with the language as well as a **detailed information** on each keyboard. 
-#### Example: 
+- Endpoint:`https://api.keyman.com/search/?q=[Language Name]`
+- Query with: Language Name
+- Result: Keyboard list & all keyboard detail of all keyboard in the list
+
+**Example:**
+
 The API returns a list of scripture that is associated with **Plains Cree** 
 - **GET**: `https://api.keyman.com/search/?q=Plains Cree`
 - **Returning object** 
@@ -68,7 +71,12 @@ The API returns a list of scripture that is associated with **Plains Cree**
 - Note: Omitted the full **keyboards** detailed list for the purpose of cleaner view 
 
 ### 2. Retrieve keyboard(s) associated with a BCP-47 tag
-#### Example: 
+
+- Endpoint:`https://api.keyman.com/search/?q=[BCP-47 tag]`
+- Query with: BCP-47 tag
+- Result: Keyboard list
+
+**Example:**
 The API returns a list of scripture that is associated with **Plains Cree** 
 - **GET**: `https://api.keyman.com/search/?q=crk`
 - **Returning object** 
@@ -88,6 +96,11 @@ The API returns a list of scripture that is associated with **Plains Cree**
 }
 ```
 ### 3. Retrieve detailed information of a keyboard 
+- Endpoint:`https://api.keyman.com/search/?q=[keyboard]`
+- Query with: keyboard
+- Result: Keyboard detail
+
+**Example:**
 - **GET**: `https://api.keyman.com/search/?q=k:fv_plains_cree`
 - **Returning object** 
 ```
